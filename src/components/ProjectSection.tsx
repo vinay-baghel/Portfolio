@@ -20,7 +20,7 @@ const projects = [
       "JWT",
     ],
     github: "https://github.com/vinay-baghel/Wellmate-ai",
-    liveDemo: "https://wellmate-ai.pages.dev/login",
+    liveDemo: "https://7d9c47fe.wellmate-ai.pages.dev/",
     color: "from-emerald-950 to-teal-950",
   },
 
